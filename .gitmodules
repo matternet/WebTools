@@ -1,6 +1,6 @@
 [submodule "JsDataflashParser"]
 	path = modules/JsDataflashParser
-	url = https://github.com/Williangalvani/JsDataflashParser
+	url = https://github.com/matternet/JsDataflashParser.git
 [submodule "modules/plotly.js"]
 	path = modules/plotly.js
 	url = https://github.com/plotly/plotly.js.git
